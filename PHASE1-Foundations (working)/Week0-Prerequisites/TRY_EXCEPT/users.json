@@ -1,0 +1,8 @@
+[
+  {"name": "Ali", "age": 22, "email": "ali@x.com"},
+  {"name": "", "age": 22, "email": "a@x.com"},
+  {"name": "Sara", "age": "twenty", "email": "sara@x.com"},
+  {"name": "Omar", "email": "omar@x.com"},
+  "just a string",
+  {"name": "Zain", "age": 200, "email": "no-at-sign"}
+]
