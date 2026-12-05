@@ -1,0 +1,1 @@
+Select name,city,dept_name from employee JOIN Department ON employee.emp_id = department.emp_id
