@@ -6,3 +6,4 @@ class Product(BaseModel):
   tags : list[str] = Field(default_factory=list)
 p=Product(name="Laptop",price="499.9",in_stock=True,tags=["Electronic","Computer"])
 print(type(p))
+

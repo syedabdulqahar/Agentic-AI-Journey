@@ -8,34 +8,20 @@
   - later on we can decorate it with sprinkles if customer demands it
 
 """
-
-
-#base function
-
-""" wihtout wrapper function
 def sprinkles(func):
-  print("* Added the sprinkles * ")
-  func()
-  
-@sprinkles
-def ice_cream():
-  print("Here is your ICECREAM")
-"""
-
-#wihtout wrapper function
-def sprinkles(func):
- def wrapper(*args,**kwargs):
-  print("* Added the sprinkles * ")
-  func(*args,**kwargs)
- return wrapper
+  def wrapper(*args):
+    print("- Added Sprikles ")
+    func(*args)
+  return wrapper
 def fudge(func):
- def wrapper(*args,**kwargs):
-  print("* Added Fudge *")
-  func(*args,**kwargs)
- return wrapper
+  def wrapper(*args):
+    print("* Added Fudge !")
+    func(*args)
+  return wrapper
 
 @sprinkles
 @fudge
-def ice_cream(flavor):
-  print(f"Here is your {flavor}  ICECREAM")
-ice_cream("Vanilla")
+def icecream(flavor):
+  print(f" * Here is you icecrea of {flavor} flavor")
+
+icecream('Vanila')
