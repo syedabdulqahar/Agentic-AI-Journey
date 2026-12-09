@@ -4,6 +4,6 @@ class Product(BaseModel):
   price : float = Field(ge=0)
   in_stock : bool = Field (default=True)
   tags : list[str] = Field(default_factory=list)
-p=Product(name="Laptop",price="499.9",in_stock=True,tags=["Electronic","Computer"])
+p=Product(name="Laptop",price=48.8,in_stock=True,tags=["Electronic","Computer"])
 print(type(p))
 
