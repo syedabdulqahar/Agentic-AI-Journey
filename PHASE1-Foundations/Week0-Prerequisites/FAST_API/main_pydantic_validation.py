@@ -1,5 +1,4 @@
-#Build a /health and a POST endpoint that validates a body
-
+#Builda /health and a POST endpoint that validates a body
 from fastapi import FastAPI
 from pydantic import BaseModel , Field
 app=FastAPI(title="Qahar's First API")
