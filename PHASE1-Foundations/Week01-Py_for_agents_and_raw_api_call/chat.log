@@ -1,0 +1,10 @@
+2026-12-10 11:18:02,013 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/opena/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-10 11:18:02,020 ERROR call failed: API error 404: 
+2026-12-10 11:21:59,998 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/opena/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-10 11:22:00,000 ERROR call failed: API error 404: 
+2026-12-10 11:23:49,262 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/opena/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-10 11:23:49,264 ERROR call failed: API error 404: 
+2026-12-10 11:26:33,251 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 11:26:33,308 INFO tokens in=2 out=41 cost=$0.000155 total=$0.000155
+2026-12-10 11:26:45,348 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 11:26:45,473 INFO tokens in=52 out=38 cost=$0.000181 total=$0.000337
