@@ -1,14 +1,10 @@
-import asyncio  # asynchronous code ko likhna 
-import json # python obj -> json and json -> python obj
-import logging # python ki library that make the diary of program tokens and cost of LLMAPI save in a fle
-import os # performing operating system operation through python
-import sys # 
-
-from dataclasses import dataclass, field
-
+import asyncio
+import logging
+import sys
+from dataclasses import dataclass , field
+import os
 import httpx
 from dotenv import load_dotenv
-
 # ---------- 1. Config ----------
 load_dotenv()  # .env file se values load karta hai
 
@@ -23,17 +19,16 @@ MAX_HISTORY = 20  # itne messages se zyada history nahi rakhni
 # ---------- 2. Logging ----------
 logging.basicConfig(
     filename="chat.log",
-    level=logging.INFO,
-    format="%(asctime)s %(levelname)s %(message)s",
+    level= logging.INFO,
+    format= "%(asctime)s %(level)s %(message)s "
 )
-log = logging.getLogger("chatbot")
+log=logging.getLogger("chatbot")
 
 # ---------- 3. Data shape ----------
 @dataclass
 class Message:
     role: str      # "user" ya "assistant"
     content: str
-
 
 @dataclass
 class ChatState:
