@@ -8,3 +8,31 @@
 2026-12-10 11:26:33,308 INFO tokens in=2 out=41 cost=$0.000155 total=$0.000155
 2026-12-10 11:26:45,348 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
 2026-12-10 11:26:45,473 INFO tokens in=52 out=38 cost=$0.000181 total=$0.000337
+2026-12-12 20:04:48,477 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-12 20:04:48,504 INFO tokens in=2 out=9 cost=$0.000035 total=$0.000035 
+2026-12-12 20:05:01,882 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-12 20:05:02,577 INFO tokens in=21 out=142 cost=$0.000548 total=$0.000583 
+2026-12-12 20:05:44,592 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-12 20:05:46,506 INFO tokens in=181 out=465 cost=$0.001880 total=$0.002463 
+2026-12-12 20:06:12,047 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-12 20:06:12,128 INFO tokens in=649 out=36 cost=$0.000622 total=$0.003085 
+2026-12-12 20:06:27,985 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-12 20:06:28,606 INFO tokens in=694 out=177 cost=$0.001184 total=$0.004269 
+2026-12-14 00:42:58,278 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-14 00:42:58,293 INFO tokens in=2 out=9 cost=$0.000035 total=$0.000035 
+2026-12-14 00:46:49,703 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-14 00:46:49,722 INFO tokens in=2 out=9 cost=$0.000035 total=$0.000035 
+2026-12-14 00:47:03,686 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-14 00:47:07,571 INFO tokens in=15 out=706 cost=$0.002659 total=$0.002694 
+2026-12-14 00:47:35,481 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-14 00:47:36,179 INFO tokens in=729 out=181 cost=$0.001226 total=$0.003919 
+2026-12-14 00:50:18,918 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-14 00:50:19,001 INFO tokens in=10 out=21 cost=$0.000086 total=$0.000086 
+2026-12-14 00:50:33,047 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-14 00:50:33,076 INFO tokens in=37 out=8 cost=$0.000058 total=$0.000144 
+2026-12-14 00:50:51,854 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-14 00:50:52,350 INFO tokens in=54 out=118 cost=$0.000483 total=$0.000627 
+2026-12-14 00:51:12,856 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-14 00:51:16,021 INFO tokens in=180 out=610 cost=$0.002423 total=$0.003050 
+2026-12-14 00:51:30,097 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK" 
+2026-12-14 00:51:30,126 INFO tokens in=796 out=10 cost=$0.000635 total=$0.003684 
