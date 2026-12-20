@@ -147,3 +147,47 @@ PROGRAM START
 
 
 ```
+
+# Learnt the format of data as a response from LLM both (Asynchronously and Synchronously) <br>
+
+#Asynchronous Format of Data
+
+```text
+
+
+data: {"choices":[{"index":0,"delta":{"role":"assistant","content":"Python"},"finish_reason":null}]}
+
+data: {"choices":[{"index":0,"delta":{"content":" ek"},"finish_reason":null}]}
+
+data: {"choices":[{"index":0,"delta":{"content":" language"},"finish_reason":null}]}
+
+data: {"choices":[{"index":0,"delta":{},"finish_reason":"stop"}],"usage":{...}}
+
+data: [DONE]
+
+```
+
+Synchronous Data
+
+```text
+{
+  "id": "chatcmpl-123",
+  "model": "gpt-4o-mini",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Python ek programming language hai."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 12,
+    "completion_tokens": 9,
+    "total_tokens": 21
+  }
+}
+
+```
