@@ -20,6 +20,20 @@
                                                 Context , Expectation
                                              2. COSTAR - Context, Objective,
                                                 Style, Tone, Audience, Response-Format
-
-
 ```
+
+# Why Outputs Vary in LLMs
+
+<b> Giving same prompt to 2 different models will result different result? why ? </b> <br>
+
+Main reason of diverging outputs are as follow : <br>
+
+- Random Choice : Model generate text on the basis of most likely token to appear next given the previous tokens, we can call it probability
+  - Example : "Weather is soo \_\_\_" [ "hot" : 70% | "cold" : 50% and so on ]
+    one major thing is ability of model to select the next token is based on thing called <b>Temperature</b> which select the randomness of selecting next token
+
+- Temperature : is the API Parameter which tells model whether it needs to
+  more creative or else it needs to generate consistent output
+                Furthermore,
+                It's range start from 0 to 1 (decimal)
+                the more you increase temperature the more you tell the model to be creative
